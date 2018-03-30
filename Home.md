@@ -11,3 +11,5 @@ Currently this page describes some related work and other ramblings.  The conten
 [Principles of Explanatory Debugging to Personalize Interactive Machine Learning](https://dl.acm.org/citation.cfm?id=2701399), Kulesza et al., IUI 2015.  Presented principles guiding how an ML system should interact with a human user to refine a classifier.  Case study was on an automatic email classification system that explained its reasoning to the human user and accepted feedback to adjust its classifier.  Classifier was naive Bayes, but the principles are general.  Principles are similar in spirit to things we've discussed in meetings. 
 
 # Visualization of features
+
+[Generating Visual Explanations](https://arxiv.org/abs/1603.08507), Hendricks et al., 2016. 
